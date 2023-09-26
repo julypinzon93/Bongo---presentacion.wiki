@@ -1,4 +1,6 @@
-Welcome to the Bongo---presentacion wiki!
+Welcome to the Bongo---presentacion 
+
+https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/1f276611-4f33-4e78-baec-ab019f12ffd1
 
 Somos una agencia que se destaca por el dinamismo, el cual sigue nuestra intuición, de esta manera potenciamos nuestras ideas y logramos sincronizarnos en armonía , formando un grupo de trabajo empático. Por eso creamos una experiencia interactiva que nos traslada a un mundo de movimiento y juego.
 
@@ -9,6 +11,8 @@ CALENTAMIENTO
 Previo a la presentación les llegará a los profesores un cajón de ritmo el cual contendrá el merchandising y el material de agencia. Juegos y una tarjeta con un código QR el cuál los llevará a un grupo de WhatsApp.
 
 Comenzamos haciendo una breve introducción presentándonos como agencia.
+![cajon-peruano](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/9de9055e-8089-4459-9ae6-8da747b51617)
+
 
 Hola somos Bongó una agencia que se destaca por el dinamismo en las ideas, para nosotros ellas tienen ritmo, porque están en constante cambio, pueden viajar de una mente a otra , contagiando y transmitiendo. ¿Por qué quedarnos en el mismo lugar ? si podemos fluir y vibrar con ellas, para llegar a lugares impensados.
 
@@ -16,24 +20,85 @@ Queremos contagiar ese ritmo que percibimos, de una forma divertida.
 
 Por eso queremos invitarlos al mundo Bongó para que se diviertan mientras se muevan ustedes y sus ideas.
 
+
 Luego por WhatsApp le envíamos el link de el universo BONGO en UNITY. Ya los introduciremos en nuestro mundo y la experiencia de nuestra agencia.
 
 SENDA DEL RITMO
 Las paredes se mueven cerrando y abriendo puertas, y el piso también se mueve, el jugador deberá ser rápido para pasar las paredes cuando estás se cierren , cuando llegue al final se cargará un poquito la barra de ritmo, y se reproduce el reel de Bongó. Pasaremos a la siguiente etapa
-![cajon-peruano](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/92da37ec-99cc-41d3-bb74-042c9b5bdf54)
-![laberinto-02](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/7357d5d6-e791-4332-b4e0-640252b2f94c)
+![laberinto-02](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/0231949e-85ad-49e5-bfe1-0cc856aa75ec)
 
-https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/bd14e422-d919-4f64-8314-54ee5dbec6b4
+[Reel](https://www.youtube.com/watch?v=f6KJ9k3Lyeg&t=3s)
 
-![logo](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/37e33b47-2ecf-4dac-85e2-81dd5e1771df)
-![portal-01 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/b5d84e47-b585-4176-a715-33d7cced504e)
-![portal-01](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/35028b8f-fcad-4f97-8bcb-64b22a7a13dc)
-![portal-02](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/04ff6eec-595e-4bc5-a2c9-0bb9163b85d6)
-![portal-03 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/c0846198-417d-4c22-a05a-0562841fdef8)
-![portal-03](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/45e0554e-7d5c-4dec-9fee-8568abd0f2c1)
-![portal-04 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/c8991d90-bbcb-4bc0-8cdc-eac4926baf85)
-![portal-04](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/197edae8-150b-4b4e-9a21-e91d133b7d3b)
-![portal-05 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/bf742642-3a6d-4bef-a6e1-0f1ae87aeed0)
-![portal-05](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/e824674a-2caf-4148-889f-2dd78c7a72dc)
-![portal-06 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/35cccd50-5dc5-48d4-8c48-c0b704c0102e)
-![portal-06](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/913324e6-2412-4d53-8fef-871e8725042e)
+Voz en off:Vamos de menos a más. Ahora tendrás que avanzar por la senda del ritmo saltando los agujeros que iras encontrando.
+
+PRIMER PORTAL DE RITMO FÍSICO - MANOS
+Luego de ver el manifiesto, volverán al recorrido y se podrá caminar hacia el portal físico manos.
+
+       Voz en off: Tendrás que mover tus manos para pasar al siguiente portal, el jugador deberá resolver una especie de guitar hero (a vibrar las 
+       cuerdas), cuando lo logren pasar , podrán ver diseño gráfico, y la barra de ritmo del personaje aumentará.
+
+![portal-01 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/e9eb6d40-b832-4b7d-b8c0-1c9eb27c79b4)
+
+                        Voz en off:Pasaste el primer portal. Preparate para el próximo desafío para tener el ritmo Bongó
+
+SEGUNDO PORTAL DEL RITMO FÍSICO - PIERNAS
+Luego de ver el diseño gráfico, se volverá al recorrido y se podrá avanzar hacia el portal físico piernas.
+
+Voz en off: El siguiente portal de ritmo físico (piernas) , se les pedirá a los jugadores que abrán el cajón del ritmo para desbloquearlo, dentro se encuentra dos maderas que deberán atarse a los pies, sentados, deben tratar de copiar una secuencia de sonidos que les enviamos vía Whatsapp  , deberán enviarlo al grupo y si lo logran copiar recibirán la contraseña del portal , deben elegir el sonido correcto para acceder, se desbloquea página web, app y juegos.
+![portal-02](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/cd0d369c-fc20-4292-9911-8729f5814b39)
+
+                                  Voz en off: Pasaste el segundo portal. Se te ve con ritmo para el próximo desafío. ¿Listo?
+
+TERCER PORTAL DE RITMO FÍSICO - CABEZA
+La barra del ritmo vuelve a subir. El tercer portal del ritmo físico (cabeza) el jugador deberá volver al cajón del ritmo (PENSAR juego que conste mover la cabeza , obtener alguna clave que tenga que ver con la temática para desbloquear 3er portal ). El jugador desbloquea campañas publicitarias.. 
+
+![portal-03 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/a8da95b8-8830-4853-9a89-48196a71fa53)
+
+                                  Voz en off: Pasaste el tercer portal. Estás a la mitad, vamos que falta menos.
+
+CUARTO PORTAL DE RITMO MENTAL
+Luego de visualizar campañas Publicitarias, se volverá al camino y podrá ir hacía el portal de ritmo mental
+
+                   Voz en off: Consiste en resolver un acertijo , algunas pistas se encontrarán en el cajón del ritmo, cuando lo logren resolver , 
+                   deberán introducir la resolución en el portal y se desbloquea motion graphic, la barra del ritmo está cerca de llenarse.
+
+![portal-04 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/f19b1c17-7c24-48c4-97c7-0276f4afdae9)
+
+                   Voz en off: Pasaste el cuarto portal. El ritmo casi es parte de vos.
+
+QUINTO PORTAL DE RITMO MENTAL
+Luego de mirar motion graphic, se volverá al camino para avanzar hacía el último portal.
+
+                 Voz en off: Se les pedirá a los jugadores que vuelvan al cajón del ritmo y tendrán que unir piezas que formen una imagen, cuando logren 
+                 resolverlo se les compartirá un tarareo y deberán introducir el sonido correcto en el portal. Se desbloquea ilustración digital.
+
+![portal-05 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/5451e344-8e10-4264-8ba5-cc1e51ebeba4)
+
+
+                Voz en off: Pasaste el quito portal. Casi tenés el ritmo Bongó incorporado, te falta el último portal.
+
+SEXTO PORTAL - PORTAL DE RITMO MENTAL Y FÍSICO
+Al terminar de visualizar ilustración digital se podrá culminar el recorrido con un último portal, el portal mental y físico.
+
+Voz en off: Consiste en que los jugadores organicen una palabra en 3D , cuando terminen se les compartirá la palabra correcta que desbloquea el último portal de 3D, ingresaran al portal y cuando termine, la barra del ritmo se llenará 
+
+![portal-06 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/369ad0b9-55c6-401f-b926-73d259d1ff4c)
+
+                              voz en off: Pasaste el último portal. ¡Lo lograste! Conseguiste recoger todas las ideas que estaban perdidas en el universo 
+                              Bongó. Y podrás verlas. Porque ahora tenés el ritmo.
+
+
+
+
+                               Las ideas tienen ritmo, está en nosotros encontrarlas. Somos Bongó. Ideas que mueven
+
+                                       Muchas gracias por acompañarnos en esta aventura del ritmo.
+
+![logo](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/62a79ffc-df2f-4f03-b5b0-d04017ed261d)
+
+© Copyright 2023 - Agencia Bongo
+
+
+
+
+
