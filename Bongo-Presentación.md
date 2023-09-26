@@ -1,13 +1,13 @@
-Welcome to the Bongo---presentacion 
+### ## # Welcome to the Bongo---presentacion 
 
 https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/1f276611-4f33-4e78-baec-ab019f12ffd1
 
 Somos una agencia que se destaca por el dinamismo, el cual sigue nuestra intuición, de esta manera potenciamos nuestras ideas y logramos sincronizarnos en armonía , formando un grupo de trabajo empático. Por eso creamos una experiencia interactiva que nos traslada a un mundo de movimiento y juego.
 
-INTRODUCCIÓN
+## INTRODUCCIÓN
 Los participantes antes de poder mover las ideas pasarán por 6 etapas para ir recolectando ideas y gracias a eso irán completando la barra de ritmo. En cada etapa tendrán distintas clases de juegos, al pasar por cada juego atraparan una idea e irán llenado la barra de ritmo la cual marcará qué tan cerca estás de reunir todas las ideas.
 
-CALENTAMIENTO
+## CALENTAMIENTO
 Previo a la presentación les llegará a los profesores un cajón de ritmo el cual contendrá el merchandising y el material de agencia. Juegos y una tarjeta con un código QR el cuál los llevará a un grupo de WhatsApp.
 
 Comenzamos haciendo una breve introducción presentándonos como agencia.
@@ -23,7 +23,7 @@ Por eso queremos invitarlos al mundo Bongó para que se diviertan mientras se mu
 
 Luego por WhatsApp le envíamos el link de el universo BONGO en UNITY. Ya los introduciremos en nuestro mundo y la experiencia de nuestra agencia.
 
-SENDA DEL RITMO
+## SENDA DEL RITMO
 Las paredes se mueven cerrando y abriendo puertas, y el piso también se mueve, el jugador deberá ser rápido para pasar las paredes cuando estás se cierren , cuando llegue al final se cargará un poquito la barra de ritmo, y se reproduce el reel de Bongó. Pasaremos a la siguiente etapa
 ![laberinto-02](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/0231949e-85ad-49e5-bfe1-0cc856aa75ec)
 
@@ -31,7 +31,7 @@ Las paredes se mueven cerrando y abriendo puertas, y el piso también se mueve, 
 
 Voz en off:Vamos de menos a más. Ahora tendrás que avanzar por la senda del ritmo saltando los agujeros que iras encontrando.
 
-PRIMER PORTAL DE RITMO FÍSICO - MANOS
+## PRIMER PORTAL DE RITMO FÍSICO - MANOS
 Luego de ver el manifiesto, volverán al recorrido y se podrá caminar hacia el portal físico manos.
 
        Voz en off: Tendrás que mover tus manos para pasar al siguiente portal, el jugador deberá resolver una especie de guitar hero (a vibrar las 
@@ -41,7 +41,7 @@ Luego de ver el manifiesto, volverán al recorrido y se podrá caminar hacia el 
 
                         Voz en off:Pasaste el primer portal. Preparate para el próximo desafío para tener el ritmo Bongó
 
-SEGUNDO PORTAL DEL RITMO FÍSICO - PIERNAS
+## SEGUNDO PORTAL DEL RITMO FÍSICO - PIERNAS
 Luego de ver el diseño gráfico, se volverá al recorrido y se podrá avanzar hacia el portal físico piernas.
 
 Voz en off: El siguiente portal de ritmo físico (piernas) , se les pedirá a los jugadores que abrán el cajón del ritmo para desbloquearlo, dentro se encuentra dos maderas que deberán atarse a los pies, sentados, deben tratar de copiar una secuencia de sonidos que les enviamos vía Whatsapp  , deberán enviarlo al grupo y si lo logran copiar recibirán la contraseña del portal , deben elegir el sonido correcto para acceder, se desbloquea página web, app y juegos.
@@ -49,14 +49,14 @@ Voz en off: El siguiente portal de ritmo físico (piernas) , se les pedirá a lo
 
                                   Voz en off: Pasaste el segundo portal. Se te ve con ritmo para el próximo desafío. ¿Listo?
 
-TERCER PORTAL DE RITMO FÍSICO - CABEZA
+## TERCER PORTAL DE RITMO FÍSICO - CABEZA
 La barra del ritmo vuelve a subir. El tercer portal del ritmo físico (cabeza) el jugador deberá volver al cajón del ritmo (PENSAR juego que conste mover la cabeza , obtener alguna clave que tenga que ver con la temática para desbloquear 3er portal ). El jugador desbloquea campañas publicitarias.. 
 
 ![portal-03 (1)](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/a8da95b8-8830-4853-9a89-48196a71fa53)
 
                                   Voz en off: Pasaste el tercer portal. Estás a la mitad, vamos que falta menos.
 
-CUARTO PORTAL DE RITMO MENTAL
+## CUARTO PORTAL DE RITMO MENTAL
 Luego de visualizar campañas Publicitarias, se volverá al camino y podrá ir hacía el portal de ritmo mental
 
                    Voz en off: Consiste en resolver un acertijo , algunas pistas se encontrarán en el cajón del ritmo, cuando lo logren resolver , 
@@ -66,7 +66,7 @@ Luego de visualizar campañas Publicitarias, se volverá al camino y podrá ir h
 
                    Voz en off: Pasaste el cuarto portal. El ritmo casi es parte de vos.
 
-QUINTO PORTAL DE RITMO MENTAL
+## QUINTO PORTAL DE RITMO MENTAL
 Luego de mirar motion graphic, se volverá al camino para avanzar hacía el último portal.
 
                  Voz en off: Se les pedirá a los jugadores que vuelvan al cajón del ritmo y tendrán que unir piezas que formen una imagen, cuando logren 
@@ -77,7 +77,7 @@ Luego de mirar motion graphic, se volverá al camino para avanzar hacía el últ
 
                 Voz en off: Pasaste el quito portal. Casi tenés el ritmo Bongó incorporado, te falta el último portal.
 
-SEXTO PORTAL - PORTAL DE RITMO MENTAL Y FÍSICO
+## SEXTO PORTAL - PORTAL DE RITMO MENTAL Y FÍSICO
 Al terminar de visualizar ilustración digital se podrá culminar el recorrido con un último portal, el portal mental y físico.
 
 Voz en off: Consiste en que los jugadores organicen una palabra en 3D , cuando terminen se les compartirá la palabra correcta que desbloquea el último portal de 3D, ingresaran al portal y cuando termine, la barra del ritmo se llenará 
@@ -96,7 +96,7 @@ Voz en off: Consiste en que los jugadores organicen una palabra en 3D , cuando t
 
 ![logo](https://github.com/julypinzon93/Bongo---presentacion/assets/146128066/62a79ffc-df2f-4f03-b5b0-d04017ed261d)
 
-© Copyright 2023 - Agencia Bongo
+                                  © Copyright 2023 - Agencia Bongo
 
 
 
